@@ -1,16 +1,21 @@
-## Hi there 👋
+# Umar Hasanov
 
-<!--
-**umar-hasanov/umar-hasanov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Business Analyst | Data Science Master's Student | Tashkent, Uzbekistan
 
-Here are some ideas to get you started:
+I work as a Business Analyst at Space Online Genesis and study Data Science (Master's) at Tashkent International University of Education. My background is in telecommunication technologies (BSc, Tashkent University of Information Technologies).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Research and professional interests
+
+**MXIK** product and service classification systems, **business analysis**, **data analytics**, **information systems**, **telecommunications**.
+
+## Education
+
+**MSc, Data Science** - Tashkent International University of Education (2026 - present)
+
+**BSc, Telecommunication Technologies** - Tashkent University of Information Technologies (2020 - 2024)
+
+## Connect
+
+**ORCID:** https://orcid.org/0009-0007-4519-758X
+
+**LinkedIn:** https://www.linkedin.com/in/umar-hasanov-5952b1376/
